@@ -1,0 +1,48 @@
+{
+ "event": "2022 British Grand Prix R",
+ "date": "2022-07-03",
+ "total_laps_logged": 815,
+ "clean_laps_used": 639,
+ "dropped_laps": 176,
+ "fastest_median": {
+  "driver": "HAM",
+  "median_s": 92.653
+ },
+ "slowest_of_top12_pct": 2.48,
+ "top5": [
+  {
+   "driver": "HAM",
+   "median_s": 92.653,
+   "gap_pct": 0.0,
+   "laps": 42
+  },
+  {
+   "driver": "SAI",
+   "median_s": 92.742,
+   "gap_pct": 0.097,
+   "laps": 42
+  },
+  {
+   "driver": "LEC",
+   "median_s": 92.776,
+   "gap_pct": 0.134,
+   "laps": 42
+  },
+  {
+   "driver": "PER",
+   "median_s": 92.926,
+   "gap_pct": 0.295,
+   "laps": 41
+  },
+  {
+   "driver": "ALO",
+   "median_s": 93.923,
+   "gap_pct": 1.371,
+   "laps": 42
+  }
+ ],
+ "degradation_fits": 41,
+ "median_slope_s_per_lap": -0.0917,
+ "median_test_mae_s": 0.816,
+ "figure": "/downloads/projects/fastf1-pace/pace.png"
+}
