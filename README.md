@@ -4,6 +4,10 @@ One script, one figure, one number set, all from the official timing feed rather
 
 **Event:** 2022 British Grand Prix, race, 3 July 2022. Chosen because FastF1 loads seasons up to 2022 without an F1 account; 2023 and later now demand a login, and no account is created for this work.
 
+![Clean-lap pace per driver](pace.png)
+
+That figure is `pace.png` from the committed run, not a mock-up.
+
 ## What it does
 
 1. Loads the session through FastF1 (MIT) and keeps every logged lap.
@@ -43,10 +47,6 @@ python3 analyze.py     # writes pace.png and summary.json
 ```
 
 Data is cached under /tmp/ff1cache; the first run downloads the session, later runs are offline.
-
-![Clean-lap pace per driver](pace.png)
-
-That figure is `pace.png` from the committed run, not a mock-up.
 
 ## Licence
 
