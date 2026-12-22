@@ -33,7 +33,9 @@ One script, one figure, one number set, all from the official timing feed rather
 - Safety car detection depends on FastF1's track-status field, which was complete for 2022. In seasons where it is missing, the filter silently keeps those laps.
 - One race. Nothing here generalises to a season until it is run across one.
 
-## Run it
+## Run it, no hosted demo
+
+There is no hosted page for this one. It is a script that writes a figure and a summary, so the way to see it is to run it.
 
 ```sh
 python3 -m pip install --user fastf1 matplotlib pandas
@@ -42,6 +44,12 @@ python3 analyze.py     # writes pace.png and summary.json
 
 Data is cached under /tmp/ff1cache; the first run downloads the session, later runs are offline.
 
+![Clean-lap pace per driver](pace.png)
+
+That figure is `pace.png` from the committed run, not a mock-up.
+
 ## Licence
+
+MIT, Copyright (c) 2026 Mohamed Ouda. See `LICENSE`. That covers the code here, not the timing data.
 
 FastF1 is MIT. The timing data itself comes from Formula 1's official feed and is subject to their terms; this is analysis for study, not redistribution of the feed.
