@@ -1,5 +1,7 @@
 # Race pace from real F1 timing data
 
+[![checks](https://github.com/mohamed-oda245/f1-race-pace/actions/workflows/checks.yml/badge.svg)](https://github.com/mohamed-oda245/f1-race-pace/actions/workflows/checks.yml)
+
 One script, one figure, one number set, all from the official timing feed rather than fixtures.
 
 **Event:** 2022 British Grand Prix, race, 3 July 2022. Chosen because FastF1 loads seasons up to 2022 without an F1 account; 2023 and later now demand a login, and no account is created for this work.
@@ -47,6 +49,8 @@ python3 analyze.py     # writes pace.png and summary.json
 ```
 
 Data is cached under /tmp/ff1cache; the first run downloads the session, later runs are offline.
+
+The numbers in the table above are checked on every push: `tests/test_summary.py` (27 checks) compares the README against the committed `summary.json` and fails if a re-run left the README quoting an older race. It does not re-run the analysis, because that downloads a session and does not belong in CI.
 
 ## Licence
 
